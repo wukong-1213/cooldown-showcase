@@ -2,33 +2,64 @@
 
 [English](README.md) · **한국어** · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [Tiếng Việt](README.vi.md) · [Português (Brasil)](README.pt-BR.md) · [Español (Latinoamérica)](README.es.md) · [Türkçe](README.tr.md)
 
-리그 오브 레전드 게임을 시작하기 전에 내 챔피언과 상대의 스킬 쿨타임을 확인할 수 있습니다.
+게임 시작 전에 내 챔피언과 상대의 스킬 쿨타임을 빠르게 확인하는 롤 정보 도구입니다.
 
-**운영 사이트:** [soongi.top](https://soongi.top)
+**서비스 주소:** [soongi.top](https://soongi.top)
 
-## 확인할 수 있는 정보
+## 어떤 정보를 볼 수 있나요?
 
 - P/Q/W/E/R의 랭크별 쿨타임과 게임 내 스킬 설명
-- 내 챔피언과 상대를 나란히 비교하는 VS 화면, 레벨별 기본 능력치
+- 내 챔피언과 상대를 나란히 놓는 VS 비교, 라인 팁, 레벨별 기본 능력치
+- 상대 소환사 주문의 남은 시간을 보여 주는 스펠 타이머
 - 제이스처럼 두 형태를 가진 챔피언의 형태별 스킬 정보
-- 아이템·룬·소환사 주문 백과, 패치 변경 내역
-- 휴대폰 화면, URL 공유, 9개 언어 지원
+- 챔피언·아이템·룬·소환사 주문 백과와 패치 변경 내역
+- 9개 언어로 제공되는 화면, 휴대폰에서의 조회와 URL 공유
 
-쿨타임 표의 수치는 스킬 가속을 적용하기 전 값입니다. 조건에 따라 달라지는 효과는 해당 스킬의 설명에 있습니다.
+쿨타임 표의 수치는 스킬 가속 적용 전입니다. 조건에 따라 달라지는 효과는 해당 스킬 설명에서 확인할 수 있습니다.
 
 ## 화면 미리보기
 
 아래 화면은 v26.24 기준입니다. 수치는 이후 패치에서 달라질 수 있습니다.
 
+### 챔피언 스킬 쿨타임
+
+![가렌 Q 스킬 설명이 열린 챔피언 스킬 쿨타임 표와 다리우스](images/cooldown-desktop.ko.png)
+
+### 챔피언 맞대결
+
 ![아트록스와 피오라의 랭크별 스킬 쿨타임을 나란히 비교하는 화면](images/vs-desktop.ko.png)
 
 <img src="images/vs-mobile.ko.png" alt="휴대폰에서 보는 챔피언 스킬 쿨타임 비교" width="320">
+
+### 상대 스펠 타이머
+
+![라인별로 상대 소환사 주문의 남은 시간을 보여 주는 스펠 타이머](images/timer-desktop.ko.png)
+
+### 아이템 백과
+
+![가격과 조합, 아이템 상세가 함께 보이는 아이템 백과](images/items-desktop.ko.png)
+
+### 룬 백과
+
+![룬 계열별로 묶은 룬 백과](images/runes-desktop.ko.png)
+
+### 챔피언 정보
+
+![일러스트와 배경 이야기, 스킨을 보여 주는 가렌 챔피언 정보](images/champion-desktop.ko.png)
+
+### 챔피언 스탯
+
+![체력 순으로 정렬한 챔피언 기본 능력치 표](images/stats-desktop.ko.png)
+
+### 패치 변경 내역
+
+![26.24 패치의 챔피언 변경 내역](images/patch-notes-desktop.ko.png)
 
 미리보기 화면은 한국어 인터페이스입니다.
 
 ## 피드백
 
-[이슈 트래커](https://github.com/wukong-1213/cooldown-showcase/issues/new/choose)에 오류 신고와 기능 제안을 남겨주세요. 수치 오류를 신고할 때는 챔피언, 스킬, 패치, 확인한 자료를 함께 적어주세요.
+[오류 신고와 기능 제안](https://github.com/wukong-1213/cooldown-showcase/issues/new/choose)을 남겨주세요. 수치 오류는 챔피언·스킬·패치와 확인한 자료를 함께 적어주시면 확인에 도움이 됩니다.
 
 ## 게임 자료
 
