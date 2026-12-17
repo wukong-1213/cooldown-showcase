@@ -26,53 +26,81 @@
 
 ![開啟蓋倫Q技能說明與達瑞斯的英雄技能冷卻時間表](images/cooldown-desktop.zh-TW.png)
 
+[開啟頁面](https://soongi.top/zh-tw)
+
 <img src="images/cooldown-mobile.zh-TW.png" alt="手機上的英雄技能冷卻時間表" width="320">
+
+[開啟頁面](https://soongi.top/zh-tw)
 
 ### 英雄對戰分析
 
 ![厄薩斯與菲歐拉的各等級技能冷卻時間對照](images/vs-desktop.zh-TW.png)
 
+[開啟頁面](https://soongi.top/zh-tw/vs?mine=Aatrox&opponent=Fiora)
+
 <img src="images/vs-mobile.zh-TW.png" alt="手機上的英雄技能冷卻時間對照" width="320">
+
+[開啟頁面](https://soongi.top/zh-tw/vs?mine=Aatrox&opponent=Fiora)
 
 ### 技能計時器
 
 ![顯示各路對手召喚師技能剩餘時間的技能計時器](images/timer-desktop.zh-TW.png)
 
+[開啟頁面](https://soongi.top/zh-tw/timer)
+
 ### 道具百科
 
 ![顯示價格、合成路線與道具詳情的道具百科](images/items-desktop.zh-TW.png)
+
+[開啟頁面](https://soongi.top/zh-tw/encyclopedia/items)
 
 ### 符文百科
 
 ![依符文路徑分組的符文百科](images/runes-desktop.zh-TW.png)
 
+[開啟頁面](https://soongi.top/zh-tw/encyclopedia/runes)
+
 ### 英雄資料
 
 ![顯示蓋倫原畫、背景故事與造型的英雄資料](images/champion-desktop.zh-TW.png)
+
+[開啟頁面](https://soongi.top/zh-tw/encyclopedia/champions/Garen)
 
 ### 英雄數值
 
 ![依生命值排序的英雄基礎數值表](images/stats-desktop.zh-TW.png)
 
+[開啟頁面](https://soongi.top/zh-tw/encyclopedia/stats)
+
 ### 版本更新內容
 
 ![26.24版本的英雄改動內容](images/patch-notes-desktop.zh-TW.png)
+
+[開啟頁面](https://soongi.top/zh-tw/patch-notes)
 
 ### 隨機單中
 
 ![顯示巴德承受傷害與技能改動的隨機單中英雄平衡調整](images/aram-desktop.zh-TW.png)
 
+[開啟頁面](https://soongi.top/zh-tw/encyclopedia/modes/aram)
+
 ### 大混戰
 
 ![顯示巴德治療量與技能改動的大混戰英雄平衡調整](images/mayhem-desktop.zh-TW.png)
+
+[開啟頁面](https://soongi.top/zh-tw/encyclopedia/modes/mayhem)
 
 ### 競技場
 
 ![顯示厄薩斯冷卻時間與技能改動的競技場英雄平衡調整](images/arena-desktop.zh-TW.png)
 
+[開啟頁面](https://soongi.top/zh-tw/encyclopedia/modes/arena)
+
 ### 超速衝點
 
 ![顯示鞋子價格與合成配方的超速衝點道具與召喚師技能](images/swiftplay-desktop.zh-TW.png)
+
+[開啟頁面](https://soongi.top/zh-tw/encyclopedia/modes/swiftplay)
 
 截圖顯示繁體中文介面。
 

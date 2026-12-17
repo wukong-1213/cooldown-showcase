@@ -26,53 +26,81 @@ The screenshots show patch v26.24. Values can change in later patches.
 
 ![Champion cooldown table with Garen's Q ability tooltip open next to Darius](images/cooldown-desktop.en.png)
 
+[Open page](https://soongi.top/en)
+
 <img src="images/cooldown-mobile.en.png" alt="Champion cooldown table on a phone" width="320">
+
+[Open page](https://soongi.top/en)
 
 ### VS matchup
 
 ![Aatrox and Fiora cooldowns by rank compared side by side](images/vs-desktop.en.png)
 
+[Open page](https://soongi.top/en/vs?mine=Aatrox&opponent=Fiora)
+
 <img src="images/vs-mobile.en.png" alt="Champion ability cooldown comparison on a phone" width="320">
+
+[Open page](https://soongi.top/en/vs?mine=Aatrox&opponent=Fiora)
 
 ### Enemy spell timers
 
 ![Enemy summoner spell timers showing remaining time for each lane](images/timer-desktop.en.png)
 
+[Open page](https://soongi.top/en/timer)
+
 ### Item encyclopedia
 
 ![Item encyclopedia showing prices, recipes, and item details](images/items-desktop.en.png)
+
+[Open page](https://soongi.top/en/encyclopedia/items)
 
 ### Rune encyclopedia
 
 ![Rune encyclopedia grouped by rune tree](images/runes-desktop.en.png)
 
+[Open page](https://soongi.top/en/encyclopedia/runes)
+
 ### Champion profile
 
 ![Garen champion profile with splash art, story, and skins](images/champion-desktop.en.png)
+
+[Open page](https://soongi.top/en/encyclopedia/champions/Garen)
 
 ### Champion stats
 
 ![Champion base stats table sorted by health](images/stats-desktop.en.png)
 
+[Open page](https://soongi.top/en/encyclopedia/stats)
+
 ### Patch notes
 
 ![Champion changes in patch 26.24](images/patch-notes-desktop.en.png)
+
+[Open page](https://soongi.top/en/patch-notes)
 
 ### ARAM
 
 ![ARAM champion balance changes showing Bard's damage taken and ability changes](images/aram-desktop.en.png)
 
+[Open page](https://soongi.top/en/encyclopedia/modes/aram)
+
 ### Mayhem
 
 ![ARAM: Mayhem champion balance changes showing Bard's healing and ability changes](images/mayhem-desktop.en.png)
+
+[Open page](https://soongi.top/en/encyclopedia/modes/mayhem)
 
 ### Arena
 
 ![Arena champion balance changes showing Aatrox's cooldowns and ability changes](images/arena-desktop.en.png)
 
+[Open page](https://soongi.top/en/encyclopedia/modes/arena)
+
 ### Swiftplay
 
 ![Swiftplay item and summoner spell page with Boots price and item tree](images/swiftplay-desktop.en.png)
+
+[Open page](https://soongi.top/en/encyclopedia/modes/swiftplay)
 
 The screenshots show the English interface.
 

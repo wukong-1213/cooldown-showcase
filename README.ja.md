@@ -26,53 +26,81 @@
 
 ![ガレンのQスキル説明を開いたチャンピオンのスキルクールダウン表とダリウス](images/cooldown-desktop.ja.png)
 
+[ページを開く](https://soongi.top/ja)
+
 <img src="images/cooldown-mobile.ja.png" alt="スマートフォンで表示したチャンピオンのスキルクールダウン表" width="320">
+
+[ページを開く](https://soongi.top/ja)
 
 ### チャンピオン比較
 
 ![エイトロックスとフィオラのランク別スキルクールダウンを並べた画面](images/vs-desktop.ja.png)
 
+[ページを開く](https://soongi.top/ja/vs?mine=Aatrox&opponent=Fiora)
+
 <img src="images/vs-mobile.ja.png" alt="スマートフォンで見るチャンピオンのスキルクールダウン比較" width="320">
+
+[ページを開く](https://soongi.top/ja/vs?mine=Aatrox&opponent=Fiora)
 
 ### スペルタイマー
 
 ![レーンごとに相手のサモナースペルの残り時間を表示するスペルタイマー](images/timer-desktop.ja.png)
 
+[ページを開く](https://soongi.top/ja/timer)
+
 ### アイテム事典
 
 ![価格、レシピ、アイテムの詳細を表示するアイテム事典](images/items-desktop.ja.png)
+
+[ページを開く](https://soongi.top/ja/encyclopedia/items)
 
 ### ルーン事典
 
 ![ルーンの系統ごとにまとめたルーン事典](images/runes-desktop.ja.png)
 
+[ページを開く](https://soongi.top/ja/encyclopedia/runes)
+
 ### チャンピオン情報
 
 ![イラスト、背景ストーリー、スキンを表示するガレンのチャンピオン情報](images/champion-desktop.ja.png)
+
+[ページを開く](https://soongi.top/ja/encyclopedia/champions/Garen)
 
 ### チャンピオンのステータス
 
 ![体力順に並べたチャンピオンの基本ステータス表](images/stats-desktop.ja.png)
 
+[ページを開く](https://soongi.top/ja/encyclopedia/stats)
+
 ### パッチ変更履歴
 
 ![パッチ26.24のチャンピオン変更内容](images/patch-notes-desktop.ja.png)
+
+[ページを開く](https://soongi.top/ja/patch-notes)
 
 ### ARAM
 
 ![バードの受けるダメージとスキル変更を表示したARAMのチャンピオン調整](images/aram-desktop.ja.png)
 
+[ページを開く](https://soongi.top/ja/encyclopedia/modes/aram)
+
 ### メイヘム
 
 ![バードの回復量とスキル変更を表示したメイヘムのチャンピオン調整](images/mayhem-desktop.ja.png)
+
+[ページを開く](https://soongi.top/ja/encyclopedia/modes/mayhem)
 
 ### アリーナ
 
 ![エイトロックスのクールダウンとスキル変更を表示したアリーナのチャンピオン調整](images/arena-desktop.ja.png)
 
+[ページを開く](https://soongi.top/ja/encyclopedia/modes/arena)
+
 ### スイフトプレイ
 
 ![ブーツの価格とレシピを表示したスイフトプレイのアイテムとサモナースペル](images/swiftplay-desktop.ja.png)
+
+[ページを開く](https://soongi.top/ja/encyclopedia/modes/swiftplay)
 
 画面は日本語のインターフェースです。
 

@@ -26,53 +26,81 @@ Las capturas muestran la versión v26.24. Los valores pueden cambiar en parches 
 
 ![Tabla de enfriamiento de habilidades con la descripción de la habilidad Q de Garen abierta junto a Darius](images/cooldown-desktop.es.png)
 
+[Abrir página](https://soongi.top/es)
+
 <img src="images/cooldown-mobile.es.png" alt="Tabla de enfriamiento de habilidades en un celular" width="320">
+
+[Abrir página](https://soongi.top/es)
 
 ### Enfrentamiento de campeones
 
 ![Comparación del enfriamiento por nivel de Aatrox y Fiora](images/vs-desktop.es.png)
 
+[Abrir página](https://soongi.top/es/vs?mine=Aatrox&opponent=Fiora)
+
 <img src="images/vs-mobile.es.png" alt="Comparación del enfriamiento de habilidades en un celular" width="320">
+
+[Abrir página](https://soongi.top/es/vs?mine=Aatrox&opponent=Fiora)
 
 ### Temporizador de hechizos del rival
 
 ![Temporizador con el tiempo restante de los hechizos de invocador del rival por línea](images/timer-desktop.es.png)
 
+[Abrir página](https://soongi.top/es/timer)
+
 ### Enciclopedia de objetos
 
 ![Enciclopedia de objetos con precios, recetas y detalles del objeto](images/items-desktop.es.png)
+
+[Abrir página](https://soongi.top/es/encyclopedia/items)
 
 ### Enciclopedia de runas
 
 ![Enciclopedia de runas agrupada por árbol de runas](images/runes-desktop.es.png)
 
+[Abrir página](https://soongi.top/es/encyclopedia/runes)
+
 ### Perfil del campeón
 
 ![Perfil de Garen con ilustración, historia y aspectos](images/champion-desktop.es.png)
+
+[Abrir página](https://soongi.top/es/encyclopedia/champions/Garen)
 
 ### Estadísticas de campeones
 
 ![Tabla de estadísticas básicas de campeones ordenada por vida](images/stats-desktop.es.png)
 
+[Abrir página](https://soongi.top/es/encyclopedia/stats)
+
 ### Cambios de parches
 
 ![Cambios de campeones del parche 26.24](images/patch-notes-desktop.es.png)
+
+[Abrir página](https://soongi.top/es/patch-notes)
 
 ### ARAM
 
 ![Balance de campeones en ARAM con daño recibido y cambios de habilidad de Bardo](images/aram-desktop.es.png)
 
+[Abrir página](https://soongi.top/es/encyclopedia/modes/aram)
+
 ### Caos
 
 ![Balance de campeones en ARAM: Caos con curación y cambios de habilidad de Bardo](images/mayhem-desktop.es.png)
+
+[Abrir página](https://soongi.top/es/encyclopedia/modes/mayhem)
 
 ### Arena
 
 ![Balance de campeones en Arena con enfriamientos y cambios de habilidad de Aatrox](images/arena-desktop.es.png)
 
+[Abrir página](https://soongi.top/es/encyclopedia/modes/arena)
+
 ### Partida Casual
 
 ![Objetos y hechizos de invocador en Partida Casual con precio y receta de Botas](images/swiftplay-desktop.es.png)
+
+[Abrir página](https://soongi.top/es/encyclopedia/modes/swiftplay)
 
 Las capturas muestran la interfaz en español.
 

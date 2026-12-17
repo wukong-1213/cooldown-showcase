@@ -26,53 +26,81 @@ As imagens abaixo mostram a versão v26.24. Os valores podem mudar em atualizaç
 
 ![Tabela de tempo de recarga das habilidades com a descrição da habilidade Q de Garen aberta ao lado de Darius](images/cooldown-desktop.pt-BR.png)
 
+[Abrir página](https://soongi.top/pt-br)
+
 <img src="images/cooldown-mobile.pt-BR.png" alt="Tabela de tempo de recarga das habilidades no celular" width="320">
+
+[Abrir página](https://soongi.top/pt-br)
 
 ### Confronto de campeões
 
 ![Comparação do tempo de recarga por nível de Aatrox e Fiora](images/vs-desktop.pt-BR.png)
 
+[Abrir página](https://soongi.top/pt-br/vs?mine=Aatrox&opponent=Fiora)
+
 <img src="images/vs-mobile.pt-BR.png" alt="Comparação do tempo de recarga das habilidades no celular" width="320">
+
+[Abrir página](https://soongi.top/pt-br/vs?mine=Aatrox&opponent=Fiora)
 
 ### Cronômetro de feitiços do oponente
 
 ![Cronômetro com o tempo restante dos feitiços de invocador do oponente por rota](images/timer-desktop.pt-BR.png)
 
+[Abrir página](https://soongi.top/pt-br/timer)
+
 ### Enciclopédia de itens
 
 ![Enciclopédia de itens com preços, receitas e detalhes do item](images/items-desktop.pt-BR.png)
+
+[Abrir página](https://soongi.top/pt-br/encyclopedia/items)
 
 ### Enciclopédia de runas
 
 ![Enciclopédia de runas agrupada por árvore de runas](images/runes-desktop.pt-BR.png)
 
+[Abrir página](https://soongi.top/pt-br/encyclopedia/runes)
+
 ### Perfil do campeão
 
 ![Perfil de Garen com ilustração, história e skins](images/champion-desktop.pt-BR.png)
+
+[Abrir página](https://soongi.top/pt-br/encyclopedia/champions/Garen)
 
 ### Atributos de campeões
 
 ![Tabela de atributos básicos dos campeões ordenada por vida](images/stats-desktop.pt-BR.png)
 
+[Abrir página](https://soongi.top/pt-br/encyclopedia/stats)
+
 ### Notas de atualização
 
 ![Mudanças de campeões na atualização 26.24](images/patch-notes-desktop.pt-BR.png)
+
+[Abrir página](https://soongi.top/pt-br/patch-notes)
 
 ### ARAM
 
 ![Balanceamento de campeões no ARAM com dano sofrido e mudanças de habilidade de Bardo](images/aram-desktop.pt-BR.png)
 
+[Abrir página](https://soongi.top/pt-br/encyclopedia/modes/aram)
+
 ### Desordem
 
 ![Balanceamento de campeões no ARAM: Desordem com cura e mudanças de habilidade de Bardo](images/mayhem-desktop.pt-BR.png)
+
+[Abrir página](https://soongi.top/pt-br/encyclopedia/modes/mayhem)
 
 ### Arena
 
 ![Balanceamento de campeões na Arena com recargas e mudanças de habilidade de Aatrox](images/arena-desktop.pt-BR.png)
 
+[Abrir página](https://soongi.top/pt-br/encyclopedia/modes/arena)
+
 ### Jogo Dinâmico
 
 ![Itens e feitiços de invocador no Jogo Dinâmico com preço e receita de Botas](images/swiftplay-desktop.pt-BR.png)
+
+[Abrir página](https://soongi.top/pt-br/encyclopedia/modes/swiftplay)
 
 As imagens mostram a interface em português.
 

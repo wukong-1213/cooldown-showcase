@@ -26,53 +26,81 @@
 
 ![가렌 Q 스킬 설명이 열린 챔피언 스킬 쿨타임 표와 다리우스](images/cooldown-desktop.ko.png)
 
+[화면 열기](https://soongi.top/ko)
+
 <img src="images/cooldown-mobile.ko.png" alt="휴대폰에서 보는 챔피언 스킬 쿨타임 표" width="320">
+
+[화면 열기](https://soongi.top/ko)
 
 ### 챔피언 맞대결
 
 ![아트록스와 피오라의 랭크별 스킬 쿨타임을 나란히 비교하는 화면](images/vs-desktop.ko.png)
 
+[화면 열기](https://soongi.top/ko/vs?mine=Aatrox&opponent=Fiora)
+
 <img src="images/vs-mobile.ko.png" alt="휴대폰에서 보는 챔피언 스킬 쿨타임 비교" width="320">
+
+[화면 열기](https://soongi.top/ko/vs?mine=Aatrox&opponent=Fiora)
 
 ### 상대 스펠 타이머
 
 ![라인별로 상대 소환사 주문의 남은 시간을 보여 주는 스펠 타이머](images/timer-desktop.ko.png)
 
+[화면 열기](https://soongi.top/ko/timer)
+
 ### 아이템 백과
 
 ![가격과 조합, 아이템 상세가 함께 보이는 아이템 백과](images/items-desktop.ko.png)
+
+[화면 열기](https://soongi.top/ko/encyclopedia/items)
 
 ### 룬 백과
 
 ![룬 계열별로 묶은 룬 백과](images/runes-desktop.ko.png)
 
+[화면 열기](https://soongi.top/ko/encyclopedia/runes)
+
 ### 챔피언 정보
 
 ![일러스트와 배경 이야기, 스킨을 보여 주는 가렌 챔피언 정보](images/champion-desktop.ko.png)
+
+[화면 열기](https://soongi.top/ko/encyclopedia/champions/Garen)
 
 ### 챔피언 스탯
 
 ![체력 순으로 정렬한 챔피언 기본 능력치 표](images/stats-desktop.ko.png)
 
+[화면 열기](https://soongi.top/ko/encyclopedia/stats)
+
 ### 패치 변경 내역
 
 ![26.24 패치의 챔피언 변경 내역](images/patch-notes-desktop.ko.png)
+
+[화면 열기](https://soongi.top/ko/patch-notes)
 
 ### 칼바람 나락
 
 ![바드의 받는 피해와 스킬 변경이 열린 칼바람 나락 챔피언 보정](images/aram-desktop.ko.png)
 
+[화면 열기](https://soongi.top/ko/encyclopedia/modes/aram)
+
 ### 증바람
 
 ![바드의 회복량과 스킬 변경이 열린 증바람 챔피언 보정](images/mayhem-desktop.ko.png)
+
+[화면 열기](https://soongi.top/ko/encyclopedia/modes/mayhem)
 
 ### 아레나
 
 ![아트록스의 쿨타임과 스킬 변경이 열린 아레나 챔피언 보정](images/arena-desktop.ko.png)
 
+[화면 열기](https://soongi.top/ko/encyclopedia/modes/arena)
+
 ### 신속 대전
 
 ![장화의 가격과 조합이 보이는 신속 대전 아이템·소환사 주문](images/swiftplay-desktop.ko.png)
+
+[화면 열기](https://soongi.top/ko/encyclopedia/modes/swiftplay)
 
 미리보기 화면은 한국어 인터페이스입니다.
 
