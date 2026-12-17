@@ -26,81 +26,81 @@ Aşağıdaki ekran görüntüleri v26.24 sürümüne aittir. Değerler sonraki y
 
 ![Garen'in Q yetenek açıklaması açık şampiyon yetenek bekleme süresi tablosu ve Darius](images/cooldown-desktop.tr.png)
 
-[Sayfayı aç](https://soongi.top/tr)
+[https://soongi.top/tr](https://soongi.top/tr)
 
 <img src="images/cooldown-mobile.tr.png" alt="Telefonda şampiyon yetenek bekleme süresi tablosu" width="320">
 
-[Sayfayı aç](https://soongi.top/tr)
+[https://soongi.top/tr](https://soongi.top/tr)
 
 ### Şampiyon eşleşmesi
 
 ![Aatrox ve Fiora'nın seviyeye göre yetenek bekleme sürelerinin karşılaştırması](images/vs-desktop.tr.png)
 
-[Sayfayı aç](https://soongi.top/tr/vs?mine=Aatrox&opponent=Fiora)
+[https://soongi.top/tr/vs?mine=Aatrox&opponent=Fiora](https://soongi.top/tr/vs?mine=Aatrox&opponent=Fiora)
 
 <img src="images/vs-mobile.tr.png" alt="Telefonda şampiyon yetenek bekleme sürelerinin karşılaştırması" width="320">
 
-[Sayfayı aç](https://soongi.top/tr/vs?mine=Aatrox&opponent=Fiora)
+[https://soongi.top/tr/vs?mine=Aatrox&opponent=Fiora](https://soongi.top/tr/vs?mine=Aatrox&opponent=Fiora)
 
 ### Rakip büyü sayacı
 
 ![Koridor başına rakibin sihirdar büyülerinin kalan süresini gösteren büyü sayacı](images/timer-desktop.tr.png)
 
-[Sayfayı aç](https://soongi.top/tr/timer)
+[https://soongi.top/tr/timer](https://soongi.top/tr/timer)
 
 ### Eşya ansiklopedisi
 
 ![Fiyat, tarif ve eşya ayrıntılarını gösteren eşya ansiklopedisi](images/items-desktop.tr.png)
 
-[Sayfayı aç](https://soongi.top/tr/encyclopedia/items)
+[https://soongi.top/tr/encyclopedia/items](https://soongi.top/tr/encyclopedia/items)
 
 ### Rün ansiklopedisi
 
 ![Rün ağacına göre gruplanmış rün ansiklopedisi](images/runes-desktop.tr.png)
 
-[Sayfayı aç](https://soongi.top/tr/encyclopedia/runes)
+[https://soongi.top/tr/encyclopedia/runes](https://soongi.top/tr/encyclopedia/runes)
 
 ### Şampiyon profili
 
 ![Garen'in illüstrasyonu, hikayesi ve kostümleriyle şampiyon profili](images/champion-desktop.tr.png)
 
-[Sayfayı aç](https://soongi.top/tr/encyclopedia/champions/Garen)
+[https://soongi.top/tr/encyclopedia/champions/Garen](https://soongi.top/tr/encyclopedia/champions/Garen)
 
 ### Şampiyon nitelikleri
 
 ![Can değerine göre sıralanmış şampiyon temel nitelikleri tablosu](images/stats-desktop.tr.png)
 
-[Sayfayı aç](https://soongi.top/tr/encyclopedia/stats)
+[https://soongi.top/tr/encyclopedia/stats](https://soongi.top/tr/encyclopedia/stats)
 
 ### Yama değişiklikleri
 
 ![26.24 yamasındaki şampiyon değişiklikleri](images/patch-notes-desktop.tr.png)
 
-[Sayfayı aç](https://soongi.top/tr/patch-notes)
+[https://soongi.top/tr/patch-notes](https://soongi.top/tr/patch-notes)
 
 ### ARAM
 
 ![Bard'ın alınan hasarı ve yetenek değişiklikleriyle ARAM şampiyon denge ayarları](images/aram-desktop.tr.png)
 
-[Sayfayı aç](https://soongi.top/tr/encyclopedia/modes/aram)
+[https://soongi.top/tr/encyclopedia/modes/aram](https://soongi.top/tr/encyclopedia/modes/aram)
 
 ### Şamata
 
 ![Bard'ın iyileştirmesi ve yetenek değişiklikleriyle ARAM: Şamata şampiyon denge ayarları](images/mayhem-desktop.tr.png)
 
-[Sayfayı aç](https://soongi.top/tr/encyclopedia/modes/mayhem)
+[https://soongi.top/tr/encyclopedia/modes/mayhem](https://soongi.top/tr/encyclopedia/modes/mayhem)
 
 ### Arena
 
 ![Aatrox'un bekleme süreleri ve yetenek değişiklikleriyle Arena şampiyon denge ayarları](images/arena-desktop.tr.png)
 
-[Sayfayı aç](https://soongi.top/tr/encyclopedia/modes/arena)
+[https://soongi.top/tr/encyclopedia/modes/arena](https://soongi.top/tr/encyclopedia/modes/arena)
 
 ### Tam Gaz
 
 ![Çizme fiyatı ve tarifiyle Tam Gaz eşya ve sihirdar büyüsü sayfası](images/swiftplay-desktop.tr.png)
 
-[Sayfayı aç](https://soongi.top/tr/encyclopedia/modes/swiftplay)
+[https://soongi.top/tr/encyclopedia/modes/swiftplay](https://soongi.top/tr/encyclopedia/modes/swiftplay)
 
 Ekran görüntüleri Türkçe arayüzü gösterir.
 

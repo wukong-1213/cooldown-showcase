@@ -26,81 +26,81 @@ Bảng thời gian hồi chiêu hiển thị giá trị trước khi áp dụng 
 
 ![Bảng thời gian hồi chiêu của tướng với mô tả kỹ năng Q của Garen đang mở cạnh Darius](images/cooldown-desktop.vi.png)
 
-[Mở trang](https://soongi.top/vi)
+[https://soongi.top/vi](https://soongi.top/vi)
 
 <img src="images/cooldown-mobile.vi.png" alt="Bảng thời gian hồi chiêu của tướng trên điện thoại" width="320">
 
-[Mở trang](https://soongi.top/vi)
+[https://soongi.top/vi](https://soongi.top/vi)
 
 ### So sánh tướng
 
 ![Màn hình so sánh thời gian hồi chiêu theo cấp của Aatrox và Fiora](images/vs-desktop.vi.png)
 
-[Mở trang](https://soongi.top/vi/vs?mine=Aatrox&opponent=Fiora)
+[https://soongi.top/vi/vs?mine=Aatrox&opponent=Fiora](https://soongi.top/vi/vs?mine=Aatrox&opponent=Fiora)
 
 <img src="images/vs-mobile.vi.png" alt="So sánh thời gian hồi chiêu kỹ năng tướng trên điện thoại" width="320">
 
-[Mở trang](https://soongi.top/vi/vs?mine=Aatrox&opponent=Fiora)
+[https://soongi.top/vi/vs?mine=Aatrox&opponent=Fiora](https://soongi.top/vi/vs?mine=Aatrox&opponent=Fiora)
 
 ### Bộ đếm phép bổ trợ đối thủ
 
 ![Bộ đếm hiển thị thời gian còn lại của phép bổ trợ đối thủ theo từng đường](images/timer-desktop.vi.png)
 
-[Mở trang](https://soongi.top/vi/timer)
+[https://soongi.top/vi/timer](https://soongi.top/vi/timer)
 
 ### Bách khoa trang bị
 
 ![Bách khoa trang bị hiển thị giá, công thức ghép và chi tiết trang bị](images/items-desktop.vi.png)
 
-[Mở trang](https://soongi.top/vi/encyclopedia/items)
+[https://soongi.top/vi/encyclopedia/items](https://soongi.top/vi/encyclopedia/items)
 
 ### Bách khoa ngọc
 
 ![Bách khoa ngọc được nhóm theo nhánh ngọc](images/runes-desktop.vi.png)
 
-[Mở trang](https://soongi.top/vi/encyclopedia/runes)
+[https://soongi.top/vi/encyclopedia/runes](https://soongi.top/vi/encyclopedia/runes)
 
 ### Thông tin tướng
 
 ![Trang thông tin tướng Garen với ảnh minh họa, cốt truyện và trang phục](images/champion-desktop.vi.png)
 
-[Mở trang](https://soongi.top/vi/encyclopedia/champions/Garen)
+[https://soongi.top/vi/encyclopedia/champions/Garen](https://soongi.top/vi/encyclopedia/champions/Garen)
 
 ### Chỉ số tướng
 
 ![Bảng chỉ số cơ bản của tướng được sắp xếp theo máu](images/stats-desktop.vi.png)
 
-[Mở trang](https://soongi.top/vi/encyclopedia/stats)
+[https://soongi.top/vi/encyclopedia/stats](https://soongi.top/vi/encyclopedia/stats)
 
 ### Lịch sử thay đổi theo phiên bản
 
 ![Thay đổi tướng trong phiên bản 26.24](images/patch-notes-desktop.vi.png)
 
-[Mở trang](https://soongi.top/vi/patch-notes)
+[https://soongi.top/vi/patch-notes](https://soongi.top/vi/patch-notes)
 
 ### ARAM
 
 ![Cân bằng tướng ARAM hiển thị sát thương gánh chịu và thay đổi kỹ năng của Bard](images/aram-desktop.vi.png)
 
-[Mở trang](https://soongi.top/vi/encyclopedia/modes/aram)
+[https://soongi.top/vi/encyclopedia/modes/aram](https://soongi.top/vi/encyclopedia/modes/aram)
 
 ### Hỗn Loạn
 
 ![Cân bằng tướng Hỗn Loạn hiển thị hồi máu và thay đổi kỹ năng của Bard](images/mayhem-desktop.vi.png)
 
-[Mở trang](https://soongi.top/vi/encyclopedia/modes/mayhem)
+[https://soongi.top/vi/encyclopedia/modes/mayhem](https://soongi.top/vi/encyclopedia/modes/mayhem)
 
 ### Võ Đài
 
 ![Cân bằng tướng Võ Đài hiển thị hồi chiêu và thay đổi kỹ năng của Aatrox](images/arena-desktop.vi.png)
 
-[Mở trang](https://soongi.top/vi/encyclopedia/modes/arena)
+[https://soongi.top/vi/encyclopedia/modes/arena](https://soongi.top/vi/encyclopedia/modes/arena)
 
 ### Siêu Tốc
 
 ![Trang bị và phép bổ trợ Siêu Tốc hiển thị giá và công thức của Giày](images/swiftplay-desktop.vi.png)
 
-[Mở trang](https://soongi.top/vi/encyclopedia/modes/swiftplay)
+[https://soongi.top/vi/encyclopedia/modes/swiftplay](https://soongi.top/vi/encyclopedia/modes/swiftplay)
 
 Ảnh chụp hiển thị giao diện tiếng Việt.
 
