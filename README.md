@@ -17,7 +17,7 @@
 
 ## 화면 미리보기
 
-아래는 기존 버전의 화면입니다. 예시 수치는 26.19 패치 기준이며 현재 패치의 수치를 보장하지 않습니다.
+아래는 v26.24 기준 화면입니다. 수치는 이후 패치에서 달라질 수 있습니다.
 
 ![아트록스와 피오라의 랭크별 스킬 쿨타임을 나란히 비교하는 화면](images/vs-desktop.ko.png)
 
@@ -32,7 +32,7 @@
 
 Check your champion's ability cooldowns alongside the opponent before a League of Legends game.
 Compare cooldowns by rank, read in-game ability descriptions, and look up items, runes and summoner spells.
-The public site is being prepared for reopening. Screenshots show an earlier version using patch 26.19 data.
+Screenshots show version v26.24. Values may change in later patches.
 
 ## 게임 자료
 
