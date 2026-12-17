@@ -4,7 +4,7 @@
 
 Antes de empezar una partida de League of Legends, consulta rápidamente el enfriamiento de las habilidades de tu campeón y del rival.
 
-**Sitio web:** [soongi.top](https://soongi.top)
+**Sitio web:** [soongi.top/es](https://soongi.top/es)
 
 ## ¿Qué puedes consultar?
 

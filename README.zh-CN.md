@@ -4,7 +4,7 @@
 
 在开始《英雄联盟》对局前，快速查看己方英雄和对手的技能冷却时间。
 
-**网站：** [soongi.top](https://soongi.top)
+**网站：** [soongi.top/zh-cn](https://soongi.top/zh-cn)
 
 ## 可以查看哪些信息？
 

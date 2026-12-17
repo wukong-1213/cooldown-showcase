@@ -4,7 +4,7 @@
 
 Compare your champion's ability cooldowns with the opponent before a League of Legends match.
 
-**Live site:** [soongi.top](https://soongi.top)
+**Live site:** [soongi.top/en](https://soongi.top/en)
 
 ## What can you check?
 

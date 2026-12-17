@@ -4,7 +4,7 @@
 
 게임 시작 전에 내 챔피언과 상대의 스킬 쿨타임을 빠르게 확인하는 롤 정보 도구입니다.
 
-**서비스 주소:** [soongi.top](https://soongi.top)
+**서비스 주소:** [soongi.top/ko](https://soongi.top/ko)
 
 ## 어떤 정보를 볼 수 있나요?
 

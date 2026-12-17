@@ -4,7 +4,7 @@
 
 Antes de começar uma partida de League of Legends, consulte rapidamente o tempo de recarga das habilidades do seu campeão e do oponente.
 
-**Site:** [soongi.top](https://soongi.top)
+**Site:** [soongi.top/pt-br](https://soongi.top/pt-br)
 
 ## O que você pode consultar?
 

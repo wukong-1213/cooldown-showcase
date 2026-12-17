@@ -4,7 +4,7 @@
 
 Trước khi vào trận Liên Minh Huyền Thoại, xem nhanh thời gian hồi chiêu của tướng mình và tướng đối thủ.
 
-**Trang web:** [soongi.top](https://soongi.top)
+**Trang web:** [soongi.top/vi](https://soongi.top/vi)
 
 ## Thông tin có thể xem
 

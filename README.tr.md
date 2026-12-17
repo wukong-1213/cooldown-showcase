@@ -4,7 +4,7 @@
 
 League of Legends maçına başlamadan önce şampiyonunuzun ve rakibinizin yetenek bekleme sürelerini hızlıca kontrol edin.
 
-**Canlı site:** [soongi.top](https://soongi.top)
+**Canlı site:** [soongi.top/tr](https://soongi.top/tr)
 
 ## Neleri kontrol edebilirsiniz?
 
