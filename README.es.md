@@ -13,6 +13,7 @@ Antes de empezar una partida de League of Legends, consulta rápidamente el enfr
 - Temporizador con el tiempo restante de los hechizos de invocador del rival
 - Habilidades de cada forma en campeones con dos formas, como Jayce
 - Enciclopedia de campeones, objetos, runas y hechizos de invocador, además de los cambios de parches
+- Ajustes de campeones, objetos, aumentos y hechizos de invocador en ARAM, Caos, Arena y Partida Casual
 - Interfaz en 9 idiomas, vista en celular y URL para compartir
 
 Los valores de la tabla de enfriamiento no incluyen aceleración de habilidad. Los efectos que cambian según la condición aparecen en la descripción de la habilidad.
@@ -23,39 +24,57 @@ Las capturas muestran la versión v26.24. Los valores pueden cambiar en parches 
 
 ### Enfriamiento de habilidades
 
-![Tabla de enfriamiento de habilidades con la descripción de la habilidad Q de Garen abierta junto a Darius](images/cooldown-desktop.ko.png)
+![Tabla de enfriamiento de habilidades con la descripción de la habilidad Q de Garen abierta junto a Darius](images/cooldown-desktop.es.png)
+
+<img src="images/cooldown-mobile.es.png" alt="Tabla de enfriamiento de habilidades en un celular" width="320">
 
 ### Enfrentamiento de campeones
 
-![Comparación del enfriamiento por nivel de Aatrox y Fiora](images/vs-desktop.ko.png)
+![Comparación del enfriamiento por nivel de Aatrox y Fiora](images/vs-desktop.es.png)
 
-<img src="images/vs-mobile.ko.png" alt="Comparación del enfriamiento de habilidades en un celular" width="320">
+<img src="images/vs-mobile.es.png" alt="Comparación del enfriamiento de habilidades en un celular" width="320">
 
 ### Temporizador de hechizos del rival
 
-![Temporizador con el tiempo restante de los hechizos de invocador del rival por línea](images/timer-desktop.ko.png)
+![Temporizador con el tiempo restante de los hechizos de invocador del rival por línea](images/timer-desktop.es.png)
 
 ### Enciclopedia de objetos
 
-![Enciclopedia de objetos con precios, recetas y detalles del objeto](images/items-desktop.ko.png)
+![Enciclopedia de objetos con precios, recetas y detalles del objeto](images/items-desktop.es.png)
 
 ### Enciclopedia de runas
 
-![Enciclopedia de runas agrupada por árbol de runas](images/runes-desktop.ko.png)
+![Enciclopedia de runas agrupada por árbol de runas](images/runes-desktop.es.png)
 
 ### Perfil del campeón
 
-![Perfil de Garen con ilustración, historia y aspectos](images/champion-desktop.ko.png)
+![Perfil de Garen con ilustración, historia y aspectos](images/champion-desktop.es.png)
 
 ### Estadísticas de campeones
 
-![Tabla de estadísticas básicas de campeones ordenada por vida](images/stats-desktop.ko.png)
+![Tabla de estadísticas básicas de campeones ordenada por vida](images/stats-desktop.es.png)
 
 ### Cambios de parches
 
-![Cambios de campeones del parche 26.24](images/patch-notes-desktop.ko.png)
+![Cambios de campeones del parche 26.24](images/patch-notes-desktop.es.png)
 
-Las capturas muestran la interfaz en coreano.
+### ARAM
+
+![Balance de campeones en ARAM con daño recibido y cambios de habilidad de Bardo](images/aram-desktop.es.png)
+
+### Caos
+
+![Balance de campeones en ARAM: Caos con curación y cambios de habilidad de Bardo](images/mayhem-desktop.es.png)
+
+### Arena
+
+![Balance de campeones en Arena con enfriamientos y cambios de habilidad de Aatrox](images/arena-desktop.es.png)
+
+### Partida Casual
+
+![Objetos y hechizos de invocador en Partida Casual con precio y receta de Botas](images/swiftplay-desktop.es.png)
+
+Las capturas muestran la interfaz en español.
 
 ## Comentarios
 

@@ -13,6 +13,7 @@ Trước khi vào trận Liên Minh Huyền Thoại, xem nhanh thời gian hồi
 - Bộ đếm hiển thị thời gian còn lại của phép bổ trợ đối thủ
 - Thông tin kỹ năng theo từng dạng của tướng có hai dạng như Jayce
 - Bách khoa tướng, trang bị, ngọc, phép bổ trợ và lịch sử thay đổi theo phiên bản
+- Cân bằng tướng, trang bị, nâng cấp và phép bổ trợ ở ARAM, Hỗn Loạn, Võ Đài và Siêu Tốc
 - Giao diện 9 ngôn ngữ, xem trên điện thoại và chia sẻ URL
 
 Bảng thời gian hồi chiêu hiển thị giá trị trước khi áp dụng Điểm Hồi Kỹ Năng. Hiệu ứng thay đổi theo điều kiện nằm trong mô tả của kỹ năng đó.
@@ -23,39 +24,57 @@ Bảng thời gian hồi chiêu hiển thị giá trị trước khi áp dụng 
 
 ### Thời gian hồi chiêu của tướng
 
-![Bảng thời gian hồi chiêu của tướng với mô tả kỹ năng Q của Garen đang mở cạnh Darius](images/cooldown-desktop.ko.png)
+![Bảng thời gian hồi chiêu của tướng với mô tả kỹ năng Q của Garen đang mở cạnh Darius](images/cooldown-desktop.vi.png)
+
+<img src="images/cooldown-mobile.vi.png" alt="Bảng thời gian hồi chiêu của tướng trên điện thoại" width="320">
 
 ### So sánh tướng
 
-![Màn hình so sánh thời gian hồi chiêu theo cấp của Aatrox và Fiora](images/vs-desktop.ko.png)
+![Màn hình so sánh thời gian hồi chiêu theo cấp của Aatrox và Fiora](images/vs-desktop.vi.png)
 
-<img src="images/vs-mobile.ko.png" alt="So sánh thời gian hồi chiêu kỹ năng tướng trên điện thoại" width="320">
+<img src="images/vs-mobile.vi.png" alt="So sánh thời gian hồi chiêu kỹ năng tướng trên điện thoại" width="320">
 
 ### Bộ đếm phép bổ trợ đối thủ
 
-![Bộ đếm hiển thị thời gian còn lại của phép bổ trợ đối thủ theo từng đường](images/timer-desktop.ko.png)
+![Bộ đếm hiển thị thời gian còn lại của phép bổ trợ đối thủ theo từng đường](images/timer-desktop.vi.png)
 
 ### Bách khoa trang bị
 
-![Bách khoa trang bị hiển thị giá, công thức ghép và chi tiết trang bị](images/items-desktop.ko.png)
+![Bách khoa trang bị hiển thị giá, công thức ghép và chi tiết trang bị](images/items-desktop.vi.png)
 
 ### Bách khoa ngọc
 
-![Bách khoa ngọc được nhóm theo nhánh ngọc](images/runes-desktop.ko.png)
+![Bách khoa ngọc được nhóm theo nhánh ngọc](images/runes-desktop.vi.png)
 
 ### Thông tin tướng
 
-![Trang thông tin tướng Garen với ảnh minh họa, cốt truyện và trang phục](images/champion-desktop.ko.png)
+![Trang thông tin tướng Garen với ảnh minh họa, cốt truyện và trang phục](images/champion-desktop.vi.png)
 
 ### Chỉ số tướng
 
-![Bảng chỉ số cơ bản của tướng được sắp xếp theo máu](images/stats-desktop.ko.png)
+![Bảng chỉ số cơ bản của tướng được sắp xếp theo máu](images/stats-desktop.vi.png)
 
 ### Lịch sử thay đổi theo phiên bản
 
-![Thay đổi tướng trong phiên bản 26.24](images/patch-notes-desktop.ko.png)
+![Thay đổi tướng trong phiên bản 26.24](images/patch-notes-desktop.vi.png)
 
-Ảnh chụp hiển thị giao diện tiếng Hàn.
+### ARAM
+
+![Cân bằng tướng ARAM hiển thị sát thương gánh chịu và thay đổi kỹ năng của Bard](images/aram-desktop.vi.png)
+
+### Hỗn Loạn
+
+![Cân bằng tướng Hỗn Loạn hiển thị hồi máu và thay đổi kỹ năng của Bard](images/mayhem-desktop.vi.png)
+
+### Võ Đài
+
+![Cân bằng tướng Võ Đài hiển thị hồi chiêu và thay đổi kỹ năng của Aatrox](images/arena-desktop.vi.png)
+
+### Siêu Tốc
+
+![Trang bị và phép bổ trợ Siêu Tốc hiển thị giá và công thức của Giày](images/swiftplay-desktop.vi.png)
+
+Ảnh chụp hiển thị giao diện tiếng Việt.
 
 ## Phản hồi
 

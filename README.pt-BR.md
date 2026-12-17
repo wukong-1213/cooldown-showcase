@@ -13,6 +13,7 @@ Antes de começar uma partida de League of Legends, consulte rapidamente o tempo
 - Cronômetro do tempo restante dos feitiços de invocador do oponente
 - Habilidades de cada forma em campeões com duas formas, como Jayce
 - Enciclopédia de campeões, itens, runas e feitiços de invocador, além das notas de atualização
+- Ajustes de campeões, itens, aprimoramentos e feitiços de invocador no ARAM, Desordem, Arena e Jogo Dinâmico
 - Interface em 9 idiomas, visualização no celular e compartilhamento por URL
 
 Os valores da tabela de recarga não incluem aceleração de habilidade. Efeitos que mudam conforme a condição ficam na descrição da habilidade.
@@ -23,39 +24,57 @@ As imagens abaixo mostram a versão v26.24. Os valores podem mudar em atualizaç
 
 ### Tempo de recarga das habilidades
 
-![Tabela de tempo de recarga das habilidades com a descrição da habilidade Q de Garen aberta ao lado de Darius](images/cooldown-desktop.ko.png)
+![Tabela de tempo de recarga das habilidades com a descrição da habilidade Q de Garen aberta ao lado de Darius](images/cooldown-desktop.pt-BR.png)
 
-### Confronto de Campeões
+<img src="images/cooldown-mobile.pt-BR.png" alt="Tabela de tempo de recarga das habilidades no celular" width="320">
 
-![Comparação do tempo de recarga por nível de Aatrox e Fiora](images/vs-desktop.ko.png)
+### Confronto de campeões
 
-<img src="images/vs-mobile.ko.png" alt="Comparação do tempo de recarga das habilidades no celular" width="320">
+![Comparação do tempo de recarga por nível de Aatrox e Fiora](images/vs-desktop.pt-BR.png)
+
+<img src="images/vs-mobile.pt-BR.png" alt="Comparação do tempo de recarga das habilidades no celular" width="320">
 
 ### Cronômetro de feitiços do oponente
 
-![Cronômetro com o tempo restante dos feitiços de invocador do oponente por rota](images/timer-desktop.ko.png)
+![Cronômetro com o tempo restante dos feitiços de invocador do oponente por rota](images/timer-desktop.pt-BR.png)
 
 ### Enciclopédia de itens
 
-![Enciclopédia de itens com preços, receitas e detalhes do item](images/items-desktop.ko.png)
+![Enciclopédia de itens com preços, receitas e detalhes do item](images/items-desktop.pt-BR.png)
 
 ### Enciclopédia de runas
 
-![Enciclopédia de runas agrupada por árvore de runas](images/runes-desktop.ko.png)
+![Enciclopédia de runas agrupada por árvore de runas](images/runes-desktop.pt-BR.png)
 
 ### Perfil do campeão
 
-![Perfil de Garen com ilustração, história e skins](images/champion-desktop.ko.png)
+![Perfil de Garen com ilustração, história e skins](images/champion-desktop.pt-BR.png)
 
 ### Atributos de campeões
 
-![Tabela de atributos básicos dos campeões ordenada por vida](images/stats-desktop.ko.png)
+![Tabela de atributos básicos dos campeões ordenada por vida](images/stats-desktop.pt-BR.png)
 
 ### Notas de atualização
 
-![Mudanças de campeões na atualização 26.24](images/patch-notes-desktop.ko.png)
+![Mudanças de campeões na atualização 26.24](images/patch-notes-desktop.pt-BR.png)
 
-As imagens mostram a interface em coreano.
+### ARAM
+
+![Balanceamento de campeões no ARAM com dano sofrido e mudanças de habilidade de Bardo](images/aram-desktop.pt-BR.png)
+
+### Desordem
+
+![Balanceamento de campeões no ARAM: Desordem com cura e mudanças de habilidade de Bardo](images/mayhem-desktop.pt-BR.png)
+
+### Arena
+
+![Balanceamento de campeões na Arena com recargas e mudanças de habilidade de Aatrox](images/arena-desktop.pt-BR.png)
+
+### Jogo Dinâmico
+
+![Itens e feitiços de invocador no Jogo Dinâmico com preço e receita de Botas](images/swiftplay-desktop.pt-BR.png)
+
+As imagens mostram a interface em português.
 
 ## Feedback
 

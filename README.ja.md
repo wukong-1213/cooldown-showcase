@@ -13,6 +13,7 @@
 - 相手のサモナースペルの残り時間を表示するスペルタイマー
 - ジェイスなど2つの形態を持つチャンピオンの形態別スキル情報
 - チャンピオン、アイテム、ルーン、サモナースペルの事典とパッチ変更履歴
+- ARAM・メイヘム・アリーナ・スウィフトプレイのチャンピオン調整、アイテム、オーグメント、サモナースペル
 - 9言語の画面、スマートフォンでの閲覧、URL共有
 
 クールダウンの表の数値はスキルヘイストを適用する前の値です。条件によって変わる効果は、そのスキルの説明で確認できます。
@@ -23,39 +24,57 @@
 
 ### チャンピオンのスキルクールダウン
 
-![ガレンのQスキル説明を開いたチャンピオンのスキルクールダウン表とダリウス](images/cooldown-desktop.ko.png)
+![ガレンのQスキル説明を開いたチャンピオンのスキルクールダウン表とダリウス](images/cooldown-desktop.ja.png)
+
+<img src="images/cooldown-mobile.ja.png" alt="スマートフォンで表示したチャンピオンのスキルクールダウン表" width="320">
 
 ### チャンピオン比較
 
-![エイトロックスとフィオラのランク別スキルクールダウンを並べた画面](images/vs-desktop.ko.png)
+![エイトロックスとフィオラのランク別スキルクールダウンを並べた画面](images/vs-desktop.ja.png)
 
-<img src="images/vs-mobile.ko.png" alt="スマートフォンで見るチャンピオンのスキルクールダウン比較" width="320">
+<img src="images/vs-mobile.ja.png" alt="スマートフォンで見るチャンピオンのスキルクールダウン比較" width="320">
 
 ### スペルタイマー
 
-![レーンごとに相手のサモナースペルの残り時間を表示するスペルタイマー](images/timer-desktop.ko.png)
+![レーンごとに相手のサモナースペルの残り時間を表示するスペルタイマー](images/timer-desktop.ja.png)
 
 ### アイテム事典
 
-![価格、レシピ、アイテムの詳細を表示するアイテム事典](images/items-desktop.ko.png)
+![価格、レシピ、アイテムの詳細を表示するアイテム事典](images/items-desktop.ja.png)
 
 ### ルーン事典
 
-![ルーンの系統ごとにまとめたルーン事典](images/runes-desktop.ko.png)
+![ルーンの系統ごとにまとめたルーン事典](images/runes-desktop.ja.png)
 
 ### チャンピオン情報
 
-![イラスト、背景ストーリー、スキンを表示するガレンのチャンピオン情報](images/champion-desktop.ko.png)
+![イラスト、背景ストーリー、スキンを表示するガレンのチャンピオン情報](images/champion-desktop.ja.png)
 
 ### チャンピオンのステータス
 
-![体力順に並べたチャンピオンの基本ステータス表](images/stats-desktop.ko.png)
+![体力順に並べたチャンピオンの基本ステータス表](images/stats-desktop.ja.png)
 
 ### パッチ変更履歴
 
-![パッチ26.24のチャンピオン変更内容](images/patch-notes-desktop.ko.png)
+![パッチ26.24のチャンピオン変更内容](images/patch-notes-desktop.ja.png)
 
-画面は韓国語のインターフェースです。
+### ARAM
+
+![バードの受けるダメージとスキル変更を表示したARAMのチャンピオン調整](images/aram-desktop.ja.png)
+
+### メイヘム
+
+![バードの回復量とスキル変更を表示したメイヘムのチャンピオン調整](images/mayhem-desktop.ja.png)
+
+### アリーナ
+
+![エイトロックスのクールダウンとスキル変更を表示したアリーナのチャンピオン調整](images/arena-desktop.ja.png)
+
+### スイフトプレイ
+
+![ブーツの価格とレシピを表示したスイフトプレイのアイテムとサモナースペル](images/swiftplay-desktop.ja.png)
+
+画面は日本語のインターフェースです。
 
 ## フィードバック
 
